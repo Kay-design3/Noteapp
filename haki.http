@@ -1,0 +1,48 @@
+POST http://localhost:3000/newnote
+Content-Type: application/json
+
+{
+    "title": "fiewnfrew D great",
+    "content": "haki don tire"
+}
+
+###
+PATCH  http://localhost:3000/updatenote/4bfa9cc026
+Content-Type: application/json
+
+{  
+    "title": "updated",
+    "content": " don tire"
+}
+
+
+
+###
+PATCH  http://localhost:3000/updatenote/5c357c9176
+Content-Type: application/json
+
+{   
+    "content": "he don tire"
+}
+
+
+###
+PATCH  http://localhost:3000/updatenote/fa4f4340d2
+Content-Type: application/json
+
+{   
+    "title": "omo"
+
+}
+
+###
+GET http://localhost:3000/sort/descending
+
+###
+GET http://localhost:3000/sort/ascending
+
+###
+GET http://localhost:3000/note/fa4f4340d2
+
+###
+DELETE  http://localhost:3000/deletenote/000a0bbf8f
